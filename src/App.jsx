@@ -256,7 +256,7 @@ async function llamarModelo({ system, user, max_tokens }) {
   const res = await fetch("/api/chat", {
     method: "POST",
     headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({ model: "claude-sonnet-4-5", max_tokens, system, messages: [{ role: "user", content: user }] }),
+    body: JSON.stringify({ model: "claude-sonnet-5-5", max_tokens, system, messages: [{ role: "user", content: user }] }),
   });
   const data = await res.json();
   if (!res.ok) throw new Error(data.error?.message || JSON.stringify(data));
