@@ -161,19 +161,19 @@ const ERROR_POOL = [
 ];
 const SEASON_POOL = {
   primavera: [
-    { texto: "Llega la avispa.\nPoliniza el higo verde.\nPolvo amarillo." },
+    { texto: "Llega la avispa.\nZumba sobre el almendro.\nPolvo amarillo." },
     { texto: "Flores de almendro.\nNieva sobre el camino.\nNadie esperaba." },
   ],
   verano: [
     { texto: "Calor de agosto.\nLa cigarra no calla.\nSombra de pino." },
-    { texto: "Noche de julio.\nVuela un murciélago negro.\nLa luna llena." },
+    { texto: "Noche de julio.\nCanta un grillo en la reja.\nCielo sin nubes." },
   ],
   otoño: [
     { texto: "Tarde de otoño.\nSobre la rama un cuervo.\nBruma en el valle." },
     { texto: "Niebla de otoño.\nAlguien quemó las hojas.\nOlor a humo." },
   ],
   invierno: [
-    { texto: "Frío de enero.\nHuellas sobre la nieve.\nNadie regresó." },
+    { texto: "Frío de enero.\nHuellas sobre la nieve.\nNadie las pisa." },
     { texto: "Noche de invierno.\nUn gato en las brasas.\nHilo de humo." },
   ],
 };
